@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b0612">
 <title>Damn Homie · Controller (UI mockup)</title>
 <!-- Art Director design deliverable for the phone-controller ticket. Static, no three.js, no frameworks: one HTML file, inline CSS + ~150 lines JS.
@@ -14,7 +14,7 @@
 html,body{margin:0;height:100%;background:var(--ink);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overscroll-behavior:none}
 body{display:flex;flex-direction:column;padding:max(12px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom))}
 header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-.wm{font-weight:900;font-style:italic;letter-spacing:1px;font-size:18px;line-height:.95;text-transform:uppercase}.wm small{display:block;font-size:10px;letter-spacing:3px;color:var(--gold)}
+.wm{font-weight:900;font-style:italic;letter-spacing:1px;font-size:18px;line-height:.95;text-transform:uppercase}.wm small{display:block;font-size:12px;letter-spacing:3px;color:var(--gold)}
 .room{background:#fff;color:var(--red);font-weight:900;font-style:italic;letter-spacing:3px;padding:4px 10px;font-size:15px;box-shadow:3px 3px 0 var(--red)}
 .dot.warn{background:#ffb300;box-shadow:0 0 6px #ffb300;animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:.2}}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3ddc84;margin-right:6px;box-shadow:0 0 6px #3ddc84}
@@ -31,12 +31,12 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;overflow:auto;padding:4px}
 .ball{aspect-ratio:1;border-radius:50%;background-size:cover;background-position:center;box-shadow:inset -6px -8px 14px rgba(0,0,0,.45),0 3px 8px rgba(0,0,0,.6);position:relative}
 .ball.sel{outline:4px solid var(--gold);outline-offset:3px}.ball.taken{opacity:.25}
-.ball.taken::after{content:attr(data-who);position:absolute;inset:auto 0 -4px;font-size:9px;font-weight:900;text-align:center;background:#000;border-radius:6px}
+.ball.taken::after{content:attr(data-who);position:absolute;inset:auto 0 -4px;font-size:12px;font-weight:900;text-align:center;background:#000;border-radius:6px}
 .me{display:flex;align-items:center;gap:12px;background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:10px}
 .me .ball{width:56px}.me b{font-size:18px;font-style:italic;text-transform:uppercase}.me span{display:block;color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1px}
 .players{display:flex;flex-direction:column;gap:6px}
 .pl{display:flex;align-items:center;gap:10px;background:var(--panel);border-radius:10px;padding:8px 10px;font-weight:800}
-.pl .ball{width:28px}.pl .st{margin-left:auto;font-size:11px;letter-spacing:1px;padding:3px 8px;border-radius:6px;background:#2a2135;color:#b9b0c6}.pl .st.r{background:#3ddc84;color:#06200f}
+.pl .ball{width:28px}.pl .st{margin-left:auto;font-size:12px;letter-spacing:1px;padding:3px 8px;border-radius:6px;background:#2a2135;color:#b9b0c6}.pl .st.r{background:#3ddc84;color:#06200f}
 .pos{display:flex;align-items:center;justify-content:space-between;background:var(--panel);border-left:5px solid var(--red);padding:8px 12px;border-radius:8px}
 .pos b{font-size:40px;font-weight:900;font-style:italic}.pos span{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:1px;text-transform:uppercase}
 .emotes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
@@ -44,12 +44,12 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 .emo:active{transform:scale(.92);background:#2a2135}.emo.cool{opacity:.35}
 .cheer{padding:16px;border-radius:14px;background:linear-gradient(90deg,var(--pink),var(--red));font-weight:900;font-style:italic;font-size:22px;text-transform:uppercase;letter-spacing:2px}
 .msg{display:flex;gap:8px}.msg input{font-size:17px;padding:12px}.msg button{padding:0 16px;border-radius:10px;background:#fff;color:var(--red);font-weight:900}
-.cnt{font-size:11px;color:#8d839b;text-align:right;margin-top:-6px}
+.cnt{font-size:12px;color:#8d839b;text-align:right;margin-top:-6px}
 .tilt{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#8d839b;border-top:1px solid var(--line);padding-top:8px}.tilt button{background:#2a2135;padding:6px 10px;border-radius:8px;font-weight:800;font-size:12px}
 .crown{font-size:64px;text-align:center;margin-top:6px}
 .won{text-align:center;font-weight:900;font-style:italic;font-size:30px;text-transform:uppercase;text-shadow:0 0 18px var(--gold)}
 .lost{text-align:center}.lost b{font-size:56px;font-style:italic}
-nav.demo{display:flex;gap:4px;justify-content:center;margin-top:10px;flex-wrap:wrap}nav.demo button{font-size:10px;padding:4px 7px;border-radius:6px;background:#1d1626;color:#8d839b}
+nav.demo{display:flex;gap:4px;justify-content:center;margin-top:10px;flex-wrap:wrap}nav.demo button{font-size:12px;padding:4px 7px;border-radius:6px;background:#1d1626;color:#8d839b}
 .toast{position:fixed;left:50%;top:18%;transform:translateX(-50%);background:#fff;color:var(--red);font-weight:900;padding:6px 14px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
 </style>
 </head>
