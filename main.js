@@ -1509,8 +1509,8 @@ function tv5UIInit() {
 #tv5lb.on i{height:6.5vh}@media (orientation:portrait){#tv5lb.on i{height:3vh}}
 #tv5lt{position:absolute;left:max(10px,env(safe-area-inset-left));bottom:calc(max(12px,env(safe-area-inset-bottom)) + 150px);display:flex;align-items:stretch;transform:translateX(-120%);transition:transform .45s cubic-bezier(.2,.9,.2,1);pointer-events:none;font-style:italic;text-transform:uppercase}
 #tv5lt.on{transform:none}#tv5lt .pos{background:#fff;color:#e0102f;font-weight:900;font-size:22px;padding:4px 10px;display:flex;align-items:center}#tv5lt .bd{background:linear-gradient(90deg,#111 0,#1d1424 100%);border-left:4px solid #e0102f;padding:4px 14px 5px}
-#tv5lt .nm{font-weight:900;font-size:18px;letter-spacing:.5px;color:#fff;line-height:1.1}#tv5lt .sub{font-weight:800;font-size:11px;letter-spacing:1.5px;color:#ffb300}#tv5lt .ball{width:30px;height:30px;border-radius:50%;background-size:cover;margin:auto 8px auto 0;box-shadow:0 0 0 2px #fff}
-#tv5lt .wm{align-self:flex-end;background:#e0102f;color:#fff;font-weight:900;font-size:9px;letter-spacing:2px;padding:2px 6px}
+#tv5lt .nm{font-weight:900;font-size:18px;letter-spacing:.5px;color:#fff;line-height:1.1}#tv5lt .sub{font-weight:800;font-size:12px;letter-spacing:1.5px;color:#ffb300}#tv5lt .ball{width:30px;height:30px;border-radius:50%;background-size:cover;margin:auto 8px auto 0;box-shadow:0 0 0 2px #fff}
+#tv5lt .wm{align-self:flex-end;background:#e0102f;color:#fff;font-weight:900;font-size:12px;letter-spacing:2px;padding:2px 6px}
 #tv5tag{position:absolute;left:50%;top:calc(max(8px,env(safe-area-inset-top)) + 8vh);transform:translateX(-50%);background:#e0102f;color:#fff;font-weight:900;font-style:italic;letter-spacing:3px;padding:4px 14px;font-size:15px;pointer-events:none;box-shadow:3px 3px 0 #000}
 #tv5tag:empty{display:none}@media (max-width:600px){#tv5lt{bottom:calc(max(12px,env(safe-area-inset-bottom)) + 170px)}#tv5lt .nm{font-size:14px}#tv5lt .pos{font-size:17px}}`;
   document.head.appendChild(css);
@@ -1662,17 +1662,17 @@ function celebUI() {
 #celebBrag{position:absolute;right:max(12px,env(safe-area-inset-right));bottom:calc(max(16px,env(safe-area-inset-bottom)) + 62px);width:min(400px,92vw);background:rgba(10,6,18,.92);border:3px solid #ffb300;padding:12px;pointer-events:auto;font-style:normal;text-transform:none}
 #celebBrag .who{font-weight:900;font-size:13px;letter-spacing:1px;color:#ffb300;margin-bottom:8px;font-style:italic}
 #celebBrag .row{display:flex;gap:8px}#celebBrag input{flex:1;font-size:18px;padding:10px;border:0;border-radius:4px;background:#fff;color:#111;min-width:0}
-#celebBrag button{font-weight:900;font-size:16px;padding:10px 16px;border:0;border-radius:4px;background:#e0102f;color:#fff}#celebBrag .cnt{font-size:11px;color:#aaa;text-align:right;margin-top:4px}
+#celebBrag button{font-weight:900;font-size:16px;padding:10px 16px;border:0;border-radius:4px;background:#e0102f;color:#fff}#celebBrag .cnt{font-size:12px;color:#aaa;text-align:right;margin-top:4px}
 @media (max-width:700px){#celebBrag{right:50%;transform:translateX(50%)}#celebBragShow{bottom:calc(max(14px,env(safe-area-inset-bottom)) + 100px)}}
 #celebBragShow{position:absolute;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 58px);transform:translate(-50%,0);width:min(980px,96vw);text-align:center;padding:10px 18px 12px;background:linear-gradient(90deg,transparent,rgba(10,6,18,.82) 12%,rgba(10,6,18,.82) 88%,transparent);border-top:3px solid #e0102f;animation:bragIn .5s cubic-bezier(.2,1.4,.4,1)}
 #celebBragShow .tx{font-weight:900;font-size:clamp(22px,5.6vw,46px);line-height:1.1;color:#fff;text-shadow:0 0 18px #ff2d95,4px 4px 0 #000;text-transform:none;word-break:break-word}
 #celebBragShow .by{margin-top:8px;font-weight:900;color:#ffb300;letter-spacing:3px;text-shadow:2px 2px 0 #000}
 @keyframes bragIn{from{transform:translate(-50%,0) scale(.3);opacity:0}to{transform:translate(-50%,0) scale(1);opacity:1}}
 .celebShop{pointer-events:auto;position:absolute;right:max(12px,env(safe-area-inset-right));bottom:calc(max(14px,env(safe-area-inset-bottom)) + 12px);background:#111;color:#fff;border:2px solid #fff;font-weight:900;font-style:italic;letter-spacing:2px;font-size:13px;padding:9px 14px;border-radius:4px;text-decoration:none}
-.celebShop:hover{background:#e0102f;border-color:#e0102f}#celebResBrag{font-weight:900;font-size:18px;margin:4px 0 10px;color:#fff;text-shadow:0 0 12px #ff2d95}#celebResBrag small{display:block;color:#ffb300;font-size:11px;letter-spacing:2px}
+.celebShop:hover{background:#e0102f;border-color:#e0102f}#celebResBrag{font-weight:900;font-size:18px;margin:4px 0 10px;color:#fff;text-shadow:0 0 12px #ff2d95}#celebResBrag small{display:block;color:#ffb300;font-size:12px;letter-spacing:2px}
 #celebBanner{position:fixed;left:0;right:0;top:calc(max(10px,env(safe-area-inset-top)) + 6vh);z-index:8;pointer-events:none;text-align:center;font-style:italic;text-transform:uppercase}
 #celebBanner .b1{display:inline-block;background:#fff;color:#e0102f;font-weight:900;letter-spacing:3px;font-size:clamp(14px,3.6vw,24px);padding:5px 18px;box-shadow:4px 4px 0 #e0102f}
-#celebBanner .b2{display:block;margin:6px auto 0;width:max-content;max-width:92vw;background:#111;color:#ffb300;font-weight:900;letter-spacing:2px;font-size:clamp(10px,2.6vw,14px);padding:3px 12px}
+#celebBanner .b2{display:block;margin:6px auto 0;width:max-content;max-width:92vw;background:#111;color:#ffb300;font-weight:900;letter-spacing:2px;font-size:clamp(12px,2.6vw,14px);padding:3px 12px}
 #celebBanner.hidden{display:none}`;
   document.head.appendChild(css);
   const pod = document.createElement('div'); pod.id = 'celebPod'; pod.className = 'hidden';
@@ -1960,7 +1960,7 @@ setInterval(() => { // live lower-third: gaps and the lap refresh while it is on
     + '#adGondola .rim{position:absolute;left:-14%;top:-14%;right:4.5%;bottom:12%;border-radius:0 0 8vmin 0;border-right:.45vmin solid rgba(255,255,255,.14);border-bottom:.45vmin solid rgba(255,255,255,.12);box-shadow:inset -2px -2px 4px rgba(255,255,255,.06)}'
     + '#adGondola .vig{position:absolute;inset:0;background:radial-gradient(ellipse 80% 78% at 42% 40%,transparent 58%,rgba(10,5,16,.5) 100%)}'
     + 'body #tv5lt{left:max(5vw,env(safe-area-inset-left));max-width:90vw;transform:translateX(-14px);opacity:0;transition:transform .45s cubic-bezier(.2,.9,.2,1),opacity .3s}body #tv5lt.on{transform:none;opacity:1}'
-    + 'body #tv5lt .bd{min-width:0;flex:0 1 auto}body #tv5lt .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}body #tv5lt .wm{flex:0 0 auto}@media (max-width:600px){body #tv5lt .wm{display:none}body #tv5lt .sub{font-size:10px;letter-spacing:1px}}'
+    + 'body #tv5lt .bd{min-width:0;flex:0 1 auto}body #tv5lt .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}body #tv5lt .wm{flex:0 0 auto}@media (max-width:600px){body #tv5lt .wm{display:none}body #tv5lt .sub{font-size:12px;letter-spacing:1px}}'
     + 'body #tv5tag{max-width:90vw;box-sizing:border-box;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
     + 'body #celebPod .top{left:50%;right:auto;transform:translateX(-50%);width:min(760px,90vw);box-sizing:border-box;padding:10px 14px 12px;background:linear-gradient(180deg,rgba(12,7,20,.97),rgba(24,12,36,.95));border-top:4px solid #e0102f;border-bottom:4px solid #e0102f;box-shadow:0 12px 34px rgba(0,0,0,.55),4px 4px 0 #000}'
     + 'body #celebPod .top .ribbon{box-shadow:none}body #celebPod .top .nm{text-shadow:0 0 12px rgba(255,179,0,.5),3px 3px 0 #000}body #celebPod .top .clist span{background:rgba(255,255,255,.08)}';

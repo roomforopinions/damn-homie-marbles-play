@@ -18,25 +18,25 @@ button{font:inherit;color:#fff;border:0;border-radius:14px;cursor:pointer}
 #grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:440px;width:100%}
 .pick{display:flex;flex-direction:column;align-items:center;gap:4px;background:none;padding:4px;border-radius:12px;border:2px solid transparent}
 .pick .ball{width:min(64px,18vw);height:min(64px,18vw);border-radius:50%;background-size:200% 100%;background-position:center;box-shadow:inset -8px -10px 16px rgba(0,0,0,.55),inset 6px 6px 10px rgba(255,255,255,.25),0 3px 8px rgba(0,0,0,.5)}
-.pick span{font-size:11px;font-weight:700;text-align:center;line-height:1.1}
+.pick span{font-size:12px;font-weight:700;text-align:center;line-height:1.1}
 .pick.on{border-color:#ffb300;background:rgba(255,179,0,.15)}
 #hud{position:fixed;inset:0;pointer-events:none;z-index:5}
 #top{position:absolute;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;gap:8px}
 #top div{white-space:nowrap;background:rgba(15,8,28,.75);padding:6px 12px;border-radius:10px;font-weight:800;font-size:16px;font-variant-numeric:tabular-nums}
 #board{position:absolute;left:max(6px,env(safe-area-inset-left));top:calc(max(8px,env(safe-area-inset-top)) + 44px);display:flex;flex-direction:column;gap:2px;pointer-events:auto}
-.row{display:flex;align-items:center;gap:5px;background:rgba(15,8,28,.7);padding:1px 7px 1px 3px;border-radius:9px;font-size:11px;font-weight:700;min-width:118px;transition:transform .25s}
+.row{display:flex;align-items:center;gap:5px;background:rgba(15,8,28,.7);padding:1px 7px 1px 3px;border-radius:9px;font-size:12px;font-weight:700;min-width:118px;transition:transform .25s}
 .row.me{background:rgba(224,16,47,.85)}
 .row.cam{outline:1px solid #ffb300}
 .row .n{width:16px;text-align:right;opacity:.85}
 .row .c{width:14px;height:14px;border-radius:50%;background-size:200% 100%;background-position:center}
-.row .g{margin-left:auto;opacity:.7;font-weight:600;font-size:11px;padding-left:6px}
+.row .g{margin-left:auto;opacity:.7;font-weight:600;font-size:12px;padding-left:6px}
 #lights{position:absolute;top:28%;left:50%;transform:translateX(-50%);display:flex;gap:10px;background:rgba(10,5,15,.85);padding:10px 14px;border-radius:14px}
 #lights span{width:30px;height:30px;border-radius:50%;background:#333}
 #lights span.on{background:#ff1a2e;box-shadow:0 0 16px #ff1a2e}
 #lights.go span{background:#2bff6a;box-shadow:0 0 16px #2bff6a}
 #banner{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);font-size:clamp(28px,9vw,56px);font-weight:900;text-shadow:0 0 18px #ff2d55,3px 3px 0 #000;white-space:nowrap}
 #controls{position:absolute;bottom:max(12px,env(safe-area-inset-bottom));right:max(10px,env(safe-area-inset-right));display:flex;gap:8px;pointer-events:auto}
-#fps{position:absolute;right:6px;top:max(6px,env(safe-area-inset-top));font-size:10px;opacity:.55}
+#fps{position:absolute;right:6px;top:max(6px,env(safe-area-inset-top));font-size:12px;opacity:.55}
 #results h1{margin:0;font-size:30px;text-shadow:0 0 14px #ff2d55}
 .list{display:flex;flex-direction:column;gap:2px;width:min(380px,92vw);max-height:68vh;overflow:auto} /* Claude T-032c: all 12 rows fit at 720 px */
 .list .row{font-size:14px;padding:5px 10px 5px 5px}
@@ -56,21 +56,21 @@ button{font:inherit;color:#fff;border:0;border-radius:14px;cursor:pointer}
 #pcolors b{width:24px;height:24px;border-radius:50%;display:block;border:2px solid transparent;cursor:pointer}
 #pcolors b.on{border-color:#fff}
 .pick{position:relative}
-.pick .tag{position:absolute;top:0;right:0;font-size:10px;font-weight:900;padding:1px 5px;border-radius:8px;color:#111}
+.pick .tag{position:absolute;top:0;right:0;font-size:12px;font-weight:900;padding:1px 5px;border-radius:8px;color:#111}
 .pick.taken .ball{box-shadow:0 0 0 3px var(--pc),0 3px 8px rgba(0,0,0,.5)}
 /* timing tower */
 #top{gap:6px}
 #top div{font-size:14px;padding:5px 10px}
 #lap{background:#e0102f!important}
 #tower{position:absolute;left:max(6px,env(safe-area-inset-left));top:calc(max(8px,env(safe-area-inset-top)) + 2px);pointer-events:auto;width:158px}
-#tower .th{background:#e0102f;font-weight:900;font-size:10px;letter-spacing:2px;padding:3px 8px;border-radius:8px 8px 0 0;font-style:italic}
+#tower .th{background:#e0102f;font-weight:900;font-size:12px;letter-spacing:2px;padding:3px 8px;border-radius:8px 8px 0 0;font-style:italic}
 #board{display:flex;flex-direction:column;gap:1px}
-#board .row{border-radius:0;min-width:0;padding:1px 6px 1px 2px;font-size:11px;height:17px;background:rgba(12,6,24,.82);position:relative}
+#board .row{border-radius:0;min-width:0;padding:1px 6px 1px 2px;font-size:12px;height:19px;background:rgba(12,6,24,.82);position:relative}
 #board .row.pl{background:rgba(12,6,24,.92);box-shadow:inset 3px 0 0 var(--pc)}
 #board .row.cam{outline:1px solid #ffb300;outline-offset:-1px}
-.row .ar{width:9px;font-size:8px;text-align:center}
+.row .ar{width:11px;font-size:12px;text-align:center}
 .row .ar.up{color:#2bff6a}.row .ar.dn{color:#ff3b4f}
-.row .pt{font-size:9px;font-weight:900;padding:0 4px;border-radius:6px;color:#111;background:var(--pc);margin-left:3px;max-width:44px;overflow:hidden;white-space:nowrap}
+.row .pt{font-size:12px;font-weight:900;padding:0 4px;border-radius:6px;color:#111;background:var(--pc);margin-left:3px;max-width:60px;overflow:hidden;white-space:nowrap}
 .row .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:66px}
 .row .fl{width:6px;height:6px;border-radius:50%;background:#b04cff;margin-left:3px;box-shadow:0 0 6px #b04cff}
 .row .g{font-variant-numeric:tabular-nums}
@@ -90,7 +90,7 @@ button{font:inherit;color:#fff;border:0;border-radius:14px;cursor:pointer}
 #cams button.on{background:#e0102f}
 #muteBtn{position:absolute;right:max(8px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));pointer-events:auto}
 #fps{top:auto;bottom:calc(max(12px,env(safe-area-inset-bottom)) + 34px)}
-#shotTag{position:absolute;right:8px;top:max(8px,env(safe-area-inset-top));font-size:10px;font-weight:800;letter-spacing:1px;background:rgba(12,6,24,.7);padding:3px 7px;border-radius:6px;opacity:.85}
+#shotTag{position:absolute;right:8px;top:max(8px,env(safe-area-inset-top));font-size:12px;font-weight:800;letter-spacing:1px;background:rgba(12,6,24,.7);padding:3px 7px;border-radius:6px;opacity:.85}
 /* replay */
 #rp{position:fixed;inset:0;z-index:7;pointer-events:none}
 #rpBadge{position:absolute;right:10px;top:max(10px,env(safe-area-inset-top));background:#fff;color:#e0102f;font-weight:900;font-style:italic;letter-spacing:2px;padding:5px 12px;border-radius:6px;font-size:16px;box-shadow:0 0 0 3px #e0102f}
@@ -124,7 +124,7 @@ button{font:inherit;color:#fff;border:0;border-radius:14px;cursor:pointer}
 #cats::-webkit-scrollbar{display:none}
 #cats button{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:rgba(20,10,35,.75);border:1px solid rgba(255,255,255,.25);font-size:13px;font-weight:800;white-space:nowrap}
 #cats button.on{background:#ffb300;color:#160c26;border-color:#ffb300}
-#cats button i{font-style:normal;font-size:9px;background:#ff2d95;color:#fff;border-radius:6px;padding:1px 4px;margin-left:3px;vertical-align:2px}
+#cats button i{font-style:normal;font-size:12px;background:#ff2d95;color:#fff;border-radius:6px;padding:1px 4px;margin-left:3px;vertical-align:2px}
 #grid{grid-template-columns:repeat(auto-fill,minmax(76px,1fr));max-width:min(560px,96vw);max-height:min(46vh,380px);overflow-y:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch;align-content:start}
 .pick .ball{display:block;object-fit:cover;background:#22163a}
 @media (max-width:480px){#grid{grid-template-columns:repeat(4,1fr);gap:6px;max-height:40vh}.pick .ball{width:min(56px,17vw);height:min(56px,17vw)}}
@@ -143,7 +143,7 @@ button{font:inherit;color:#fff;border:0;border-radius:14px;cursor:pointer}
 #photo .pmargin{top:calc(max(14px,env(safe-area-inset-top)) + 64px)}
 body #celebPod .top{top:calc(max(8px,env(safe-area-inset-top)) + 4px)}
 body #celebPod .nm{font-size:clamp(24px,5.5vw,46px);margin-top:4px}
-body #celebPod .sub{font-size:clamp(11px,2.6vw,15px);margin-top:3px}
+body #celebPod .sub{font-size:clamp(12px,2.6vw,15px);margin-top:3px}
 #board{transform:scale(1.3);transform-origin:top left}
 #top{transform:translateX(-50%) scale(1.3);transform-origin:top center}
 #rpCap{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:92vw} /* Claude T-041 (AD): replay strap stays on one line */
